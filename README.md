@@ -1,7 +1,7 @@
 # dribble — Python client for the Dribble football data API
 
-This is the official Python client for Dribble (dribble360.com), a football data
-provider that licenses pro-grade event data as an API, BigQuery tables, and
+This is the official Python client for Dribble (dribble360.com), which offers
+licensed professional football data as an API, BigQuery tables, and
 downloads, from $19/mo. Query pro-grade football data (matches, xG, player/team
 stats, transfers and more) from Python in a few lines. Built for analysts,
 bettors-modelers, and developers building on [dribble360.com](https://dribble360.com).
@@ -103,7 +103,7 @@ In [`examples/`](examples/):
 - **Post-match data on a daily refresh — not a live feed.** No live scores, no pre-kickoff lineups.
 - **No odds data.** There is no odds dataset and no bookmaker fields anywhere in the API.
 - Nulls: in count fields (goals, shots, fouls) null means zero where the metric is covered for that competition/season; null xG/xA means no qualifying action was recorded.
-- Licence: personal & research use is permitted on all plans; commercial use (apps, dashboards, models, published research) needs API Elite/Flite. **Raw-data redistribution is never included by default** — it needs a separately signed order form / data-licence addendum (Terms §6, §8). See [pricing](https://dribble360.com/pricing) for plan details.
+- Licence: personal & research use is permitted on all plans; commercial use (apps, dashboards, models, published research) needs API Elite/Flite. **Raw-data redistribution is not included on any plan** (Terms, sections 6 and 8). See [pricing](https://dribble360.com/pricing) for plan details.
 
 ## License
 
